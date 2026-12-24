@@ -1,0 +1,33 @@
+Resource	Use in this study	Version or date	Resource link or study reference
+OMIM mim2gene	Entry type and gene links	2026-12-12	https://omim.org/static/omim/data/mim2gene.txt
+NCBI mim2gene_medgen	Phenotype links, eligibility flags and source	2026-12-12	https://ftp.ncbi.nlm.nih.gov/gene/DATA/
+OMIM API	Entry text, allelic variants and references	2026-12-12 to 2026-12-14	https://api.omim.org/
+OMIM API, mapped entries	1,475 entries with unknown molecular basis	2026-12-15	https://api.omim.org/
+NCBI OMIM E-utilities	Summaries and citation checks	2026-12-12	https://www.ncbi.nlm.nih.gov/books/NBK25501/
+Gene-RD-Provenance	Ehrhart citation proposals and prior compilation	v2.1	https://doi.org/10.6084/m9.figshare.c.4400798.v3
+PubMed E-utilities	Publication and entry dates for candidate papers	2026-12-12	https://www.ncbi.nlm.nih.gov/books/NBK25501/
+ClinVar	Variant citations for dating only	2026-12-12	https://www.ncbi.nlm.nih.gov/clinvar/
+Human Phenotype Ontology	Inheritance and phenotype annotations	release 2026-12-09	https://hpo.jax.org/
+HGNC	Gene identifiers, symbols and model eligibility	2026-12-08	https://www.genenames.org/download/
+NCBI gene files	Gene names and dated publication links	2026-12-12	https://ftp.ncbi.nlm.nih.gov/gene/DATA/
+gnomAD	Genetic constraint including LOEUF, pLI and missense Z	v2.1.1	https://gnomad.broadinstitute.org/downloads
+GTEx	Median expression across 54 tissues	v8	https://gtexportal.org/home/downloads/adult-gtex/bulk_tissue_expression
+Human Protein Atlas	Expression, localization and protein classes	file dated 2026-11-10	https://www.proteinatlas.org/about/download
+BioGRID	Physical interactions linked to publications	5.0.264	https://downloads.thebiogrid.org/
+Gene Ontology	Experimental and other retained functional annotations	GAF 2026-05-21 / ontology 2026-07-26	https://geneontology.org/
+Mouse Genome Informatics	Mouse phenotypes, ontology and orthology	Dec 2026 / MP 2026-12-03	https://www.informatics.jax.org/downloads/reports/
+Ensembl BioMart	Paralogs, sequence identity and gene structure	current release, Dec 2026	https://www.ensembl.org/biomart/
+Alliance of Genome Resources	Cross-species orthology	v9.0.0	https://www.alliancegenome.org/downloads
+UniProtKB/Swiss-Prot	Protein characteristics and families	Dec 2026	https://www.uniprot.org/uniprotkb
+MitoCarta	Nuclear genes encoding mitochondrial proteins	3.0 (2020)	https://www.broadinstitute.org/mitocarta
+Hart laboratory gene lists	Essential and nonessential genes	v2 / v1	https://github.com/hart-lab/bagel
+GenCC	External assertions for sensitivity and annotation only	2026-12-12	https://thegencc.org/download
+ClinGen	External annotations only	2026-12-12	https://search.clinicalgenome.org/kb/gene-validity
+Orphanet	Cross-check source, excluded from model inputs	2026-06-23	https://sciences.orphadata.com/genes/
+GeneBayes	Selection against heterozygous loss of function	Zenodo 10403680	https://zenodo.org/records/10403680
+DepMap Chronos	Gene essentiality and coessentiality	24Q4	https://doi.org/10.25452/figshare.plus.27993248
+IMPC	Mouse viability and phenotypes	latest release, Dec 2026	https://www.mousephenotype.org/data/release
+BrainSpan	Developmental brain expression	2013 gene matrix	https://www.brainspan.org/static/download.html
+HuRI	Binary protein interactions	2020	https://interactome-atlas.org/download
+BioPlex	Protein interactions by affinity purification	3.0 (Dec 2019 networks)	https://bioplex.hms.harvard.edu/interactions.php
+Sequencing cohorts	Dating checks and dated cohort predictors in S3	papers 2010-2022	Data S3
